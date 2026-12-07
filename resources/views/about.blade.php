@@ -12,7 +12,7 @@
     @include('include.header')
 
     <div class="container-fluid mt-3">
-        <h3>About Page 3
+        <h3>Hi, This is About Page
             
         </h3>
     </div>
